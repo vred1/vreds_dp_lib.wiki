@@ -21,7 +21,7 @@ These require a certain slot to work with:
 <code>armor:{...}</code> any armor slot.
 
 <details>
-# <summary>Component: <code>on_hit_effect</code></summary>
+<summary> Component: <code>on_hit_effect</code></summary>
 
 **boolean**
 
@@ -46,8 +46,12 @@ When hitting an entity (either arrow or hand) it will give an arrow to the playe
 
 </details>
 
+
+***
+
+
 <details>
-# <summary>Component: <code>entity_hit_effect</code></summary>
+<summary> Component: <code>entity_hit_effect</code></summary>
 
 **boolean**
 
@@ -73,8 +77,12 @@ While holding the shield in offhand, recieving a hit from an entity will push it
 
 </details>
 
+
+***
+
+
 <details>
-# <summary>Component: <code>on_kill</code></summary>
+<summary> Component: <code>on_kill</code></summary>
 
 **boolean**
 
@@ -100,8 +108,12 @@ After killing an entity, the user will get strength 2 for a few seconds.
 </details>
 
 
+
+***
+
+
 <details>
-# <summary>Component: <code>double_sneak_effect</code></summary>
+<summary> Component: <code>double_sneak_effect</code></summary>
 
   **boolean**
 
@@ -127,8 +139,12 @@ This will make the stick give speed 3 when tapping the sneak button twice in qui
 
 </details>
 
+
+***
+
+
 <details>
-# <summary>Component: <code>tap_sneak_effect</code></summary>
+<summary> Component: <code>tap_sneak_effect</code></summary>
 
   **boolean**
 
@@ -154,8 +170,12 @@ This will make the boots give jump boost and emit particles when tapping sneak.
 
 </details>
 
+
+***
+
+
 <details>
-# <summary>Component: <code>interaction</code></summary>
+<summary> Component: <code>interaction</code></summary>
 
   **string**
 
@@ -186,8 +206,12 @@ say right click
 
 </details>
 
+
+***
+
+
 <details>
-# <summary>Component: <code>no_interaction_right_click</code></summary>
+<summary> Component: <code>no_interaction_right_click</code></summary>
 
   **boolean**
 
@@ -215,8 +239,12 @@ execute anchored eyes run particle flame ^ ^ ^3
 
 </details>
 
+
+***
+
+
 <details>
-# <summary>Component: <code>scrollable</code></summary>
+<summary> Component: <code>scrollable</code></summary>
 
   **boolean**
 
