@@ -20,8 +20,8 @@ These require a certain slot to work with:
 
 <code>armor:{...}</code> any armor slot.
 
-<details>
-<summary> Component: <code>on_hit_effect</code></summary>
+
+# Component: <code>on_hit_effect</code>
 
 **boolean**
 
@@ -44,14 +44,9 @@ say I hit an entity!
 
 When hitting an entity (either arrow or hand) it will give an arrow to the player.
 
-</details>
 
 
-***
-
-
-<details>
-<summary> Component: <code>entity_hit_effect</code></summary>
+# Component: <code>entity_hit_effect</code>
 
 **boolean**
 
@@ -75,14 +70,9 @@ execute rotated as @s on attacker run tp @s ^ ^ ^2
 
 While holding the shield in offhand, recieving a hit from an entity will push it away by 2 blocks.
 
-</details>
 
 
-***
-
-
-<details>
-<summary> Component: <code>on_kill</code></summary>
+# Component: <code>on_kill</code>
 
 **boolean**
 
@@ -105,15 +95,10 @@ effect give @s strength 10 1 true
 
 After killing an entity, the user will get strength 2 for a few seconds.
 
-</details>
 
 
 
-***
-
-
-<details>
-<summary> Component: <code>double_sneak_effect</code></summary>
+# Component: <code>double_sneak_effect</code>
 
   **boolean**
 
@@ -137,14 +122,9 @@ effect give @s speed 2 2
 
 This will make the stick give speed 3 when tapping the sneak button twice in quick succession(while holding the item in either hand).
 
-</details>
 
 
-***
-
-
-<details>
-<summary> Component: <code>tap_sneak_effect</code></summary>
+# Component: <code>tap_sneak_effect</code>
 
   **boolean**
 
@@ -168,14 +148,9 @@ particle cloud ^ ^ ^ 0 0 0 0.2 30
 
 This will make the boots give jump boost and emit particles when tapping sneak.
 
-</details>
 
 
-***
-
-
-<details>
-<summary> Component: <code>interaction</code></summary>
+# Component: <code>interaction</code>
 
   **string**
 
@@ -204,14 +179,9 @@ say left click
 say right click
 ```
 
-</details>
 
 
-***
-
-
-<details>
-<summary> Component: <code>no_interaction_right_click</code></summary>
+# Component: <code>no_interaction_right_click</code>
 
   **boolean**
 
@@ -235,16 +205,9 @@ execute anchored eyes run particle flame ^ ^ ^2
 execute anchored eyes run particle flame ^ ^ ^3
 ```
 
-</details>
-
-</details>
 
 
-***
-
-
-<details>
-<summary> Component: <code>scrollable</code></summary>
+# Component: <code>scrollable</code>
 
   **boolean**
 
@@ -279,5 +242,3 @@ data/<namespace>/item_modifier/page/<weapon_id>/<n>.json
 ```
 
 The example is a pretty simple multitool, where each "page" switches the multitool to a different item. An important thing to mention is that each item modifier changes the <code>map_id</code> for next item modifier to use.
-
-</details>
