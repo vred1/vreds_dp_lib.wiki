@@ -5,4 +5,4 @@ This tools is split into different sections:
 
 - [**Data Components**](https://github.com/vred1/vreds_dp_lib/wiki/Data-components)
 - [**Behavior Components**](https://github.com/vred1/vreds_dp_lib/wiki/Behavior-components)
-- [**Events**](https://github.com/vred1/vreds_dp_lib/wiki/Events-components)
+- [**Misc**](https://github.com/vred1/vreds_dp_lib/wiki/Misc)
