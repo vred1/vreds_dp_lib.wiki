@@ -21,7 +21,7 @@ These require a certain slot to work with:
 <code>armor:{...}</code> any armor slot.
 
 
-# Component: <code>on_hit_effect</code>
+## Component: <code>on_hit_effect</code>
 
 **boolean**
 
@@ -46,7 +46,7 @@ When hitting an entity (either arrow or hand) it will give an arrow to the playe
 
 
 
-# Component: <code>entity_hit_effect</code>
+## Component: <code>entity_hit_effect</code>
 
 **boolean**
 
@@ -72,7 +72,7 @@ While holding the shield in offhand, recieving a hit from an entity will push it
 
 
 
-# Component: <code>on_kill</code>
+## Component: <code>on_kill</code>
 
 **boolean**
 
@@ -98,7 +98,7 @@ After killing an entity, the user will get strength 2 for a few seconds.
 
 
 
-# Component: <code>double_sneak_effect</code>
+## Component: <code>double_sneak_effect</code>
 
   **boolean**
 
@@ -124,7 +124,7 @@ This will make the stick give speed 3 when tapping the sneak button twice in qui
 
 
 
-# Component: <code>tap_sneak_effect</code>
+## Component: <code>tap_sneak_effect</code>
 
   **boolean**
 
@@ -150,7 +150,7 @@ This will make the boots give jump boost and emit particles when tapping sneak.
 
 
 
-# Component: <code>interaction</code>
+## Component: <code>interaction</code>
 
   **string**
 
@@ -181,7 +181,7 @@ say right click
 
 
 
-# Component: <code>no_interaction_right_click</code>
+## Component: <code>no_interaction_right_click</code>
 
   **boolean**
 
@@ -207,7 +207,7 @@ execute anchored eyes run particle flame ^ ^ ^3
 
 
 
-# Component: <code>scrollable</code>
+## Component: <code>scrollable</code>
 
   **boolean**
 
