@@ -82,13 +82,14 @@ function vred_lib:particle_system/test/1 {id:<particle.id>,count:<count>,dx:<dx>
 speed:<speed> lifetime:<lifetime>,\
 owner_id:<owner_id, vred_lib.id score of the particle owner>}
 ```
-`<particle.id>` is the particle id (**string**).
-`<dx>`,`<dy>`,`<dz>` indicate the area in which the particle will be spawned (**integer**).
-`<speed>` is used to calculate the speed of the particle (**integer**)
-actual speed = (<speed> / 10 blocks )/ tick
-Maximum <speed> is 10.
-`<lifetime>` how long the particle will last (**integer**, arbitrary).
-`<owner_id>` is the vred_lib.id score of the owner of the particle (either can be "none" or **integer**). If it's none, the particle has just no owner.
+
+- `<particle.id>` is the particle id (**string**).
+- `<dx>`,`<dy>`,`<dz>` indicate the area in which the particle will be spawned (**integer**).
+- `<speed>` is used to calculate the speed of the particle (**integer**, max is 10).
+
+Actual speed = (<speed> / 10 blocks )/ tick
+- `<lifetime>` how long the particle will last (**integer**, arbitrary).
+- `<owner_id>` is the vred_lib.id score of the owner of the particle (either can be "none" or **integer**). If it's none, the particle has just no owner.
 
 Back to our example:
 ```
