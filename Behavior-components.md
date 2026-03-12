@@ -193,7 +193,7 @@ The function will be ran constantly while holding right click.
 data/<namespace>/function/<weapon_id>/right_click.mcfunction
 ```
 
-  **Example: (needs to be changed)**
+  **Example:**
 
 ```give @s blaze_rod[custom_data={vred_lib:{id:"example:hot_rod",weapon_id:hot_rod,namespace:example,no_interaction_right_click:1b}},food={nutrition:0,saturation:0,can_always_eat:1b,eat_seconds:1000000}]```
 
@@ -204,6 +204,33 @@ execute anchored eyes run particle flame ^ ^ ^1
 execute anchored eyes run particle flame ^ ^ ^2
 execute anchored eyes run particle flame ^ ^ ^3
 ```
+
+
+
+## Component: <code>weapon_type:bow</code>
+
+  **string**
+
+This will create a custom item like a bow that doesn't require arrows. To make the effect look better, use matching custom model data between base item and bow.
+The component requires the food component:  <code>minecraft:food={nutrition:0,saturation:0,can_always_eat:1b,eat_seconds:1000000}</code>
+And will require a base item: <code>{vred_lib:{base_item:"<item_id"}}</code>
+
+It can run a function when shooting the "arrow":
+
+```
+data/<namespace>/function/<weapon_id>/shot.mcfunction
+```
+
+  **Example:**
+
+<code>give @s breeze_rod[custom_data={vred_lib:{id:"example:tnt_wand",weapon_id:tnt_wand,namespace:example,weapon_type:bow,base_item:"minecraft:breeze_rod"}}]</code>
+
+```
+# data/example/function/tnt_wand/shot.mcfunction
+execute if score @s component.bow.timer matches 21.. run summon tnt ^ ^ ^5 {Fuse:0s}
+```
+
+If the bow-like item has been in use more than 21 ticks, it will summon a tnt 5 blocks foward.
 
 
 
