@@ -5,4 +5,5 @@ This tools is split into different sections:
 
 - [**Data Components**](https://github.com/vred1/vreds_dp_lib/wiki/Data-components)
 - [**Behavior Components**](https://github.com/vred1/vreds_dp_lib/wiki/Behavior-components)
+- [**Function Tags**](https://github.com/vred1/vreds_dp_lib/wiki/Function-Tags)
 - [**Misc**](https://github.com/vred1/vreds_dp_lib/wiki/Misc)
