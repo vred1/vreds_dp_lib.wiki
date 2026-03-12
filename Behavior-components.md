@@ -230,7 +230,7 @@ data/<namespace>/function/<weapon_id>/shot.mcfunction
 execute if score @s component.bow.timer matches 21.. run summon tnt ^ ^ ^5 {Fuse:0s}
 ```
 
-If the bow-like item has been in use more than 21 ticks, it will summon a tnt 5 blocks foward.
+If the bow-like item has been in use more than 21 ticks, it will summon a tnt 5 blocks foward.  **This will only work in the main hand**.
 
 
 
