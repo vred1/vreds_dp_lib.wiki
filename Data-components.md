@@ -5,7 +5,7 @@ Pretty similar to defining item id while creating with modding.
 As general rule, every vred's DP lib component goes in the "..." part
 <code>custom_data={vred_lib:{...}}</code>
 
-# Component: <code>id</code>
+## Component: <code>id</code>
 
   **string**
 
@@ -15,7 +15,7 @@ This one doesn't really do anything important, just defines the <code>id</code> 
 <code>give @s stick[custom_data={vred_lib:{id:"example:cool_stick"}}]</code>
 </details>
 
-# Component: <code>weapon_id</code>
+## Component: <code>weapon_id</code>
 
   **string**
 
@@ -27,7 +27,7 @@ It requires a folder named from <code>weapon_id</code> in the current datapack. 
 This item won't do anything yet.
 
 
-# Component: <code>namespace</code>
+## Component: <code>namespace</code>
 
   **string**
 
