@@ -55,3 +55,42 @@ To change the behaviour and data of said projectile, target it back in the tick 
 The <code>throw</code> function will save a copy of the item and reduce the amount of the item in the main hand.
 
 Later then use <code>function vred_lib:projectile/return {id:"<projectile_id>"}</code> as the projectile to make the item return to the owner.
+
+
+## Custom Particles
+
+You can add custom particles. These particles are very barebones and are just fancy item displays that move.
+To spawn a custom projectile you first need to add the data function in this tag: #vred_lib:particle_load
+
+```# data/example/function/particle_load.json
+{
+    "replace": false,
+    "values": [
+      "example:particle/load"
+    ]
+  }
+  
+
+# data/example/function/particle/load.mcfunction
+## beetroot particle, hell yeah
+item replace entity @s[tag=<particle.id>] contents with beetroot
+```
+
+In order to summon it:
+```
+function vred_lib:particle_system/test/1 {id:<particle.id>,count:<count>,dx:<dx>,dy:<dy>,dz:<dz>,scale:<scale>,\
+speed:<speed> lifetime:<lifetime>,\
+owner_id:<owner_id, vred_lib.id score of the particle owner>}
+```
+`<particle.id>` is the particle id (**string**).
+`<dx>`,`<dy>`,`<dz>` indicate the area in which the particle will be spawned (**integer**).
+`<speed>` is used to calculate the speed of the particle (**integer**)
+actual speed = (<speed> / 10 blocks )/ tick
+Maximum <speed> is 10.
+`<lifetime>` how long the particle will last (**integer**, arbitrary).
+`<owner_id>` is the vred_lib.id score of the owner of the particle (either can be "none" or **integer**). If it's none, the particle has just no owner.
+
+Back to our example:
+```
+function vred_lib:particle_system/test/1 {id:<particle.id>,count:15,dx:0,dy:0,dz:0,scale:1,speed:1,lifetime:20,owner_id:none}
+```
